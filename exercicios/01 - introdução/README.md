@@ -1,7 +1,9 @@
-Coddy - Go - Seção 1: Fundamentos
-Tópico 1: Introdução ao Go
+# Coddy - Go - Seção 1: Fundamentos
 
-PONTO 1 - O QUE É GO?
+## Tópico 1: Introdução ao Go
+
+### PONTO 1 - O QUE É GO?
+
 Go é uma linguagem simples, rápida e compilada. Todo programa começa com package main e a função main.
 
 ```go
@@ -14,13 +16,17 @@ func main() {
 }
 ```
 
-DESAFIO
-Instruções: execute o programa já montado.
-Dica: não precisa mudar nada, só rodar.
+#### DESAFIO
 
-FIXAÇÃO 1.1
-Instruções: troque a mensagem para Welcome to Coddy! e execute.
-Dica: mexa só no texto entre aspas.
+**Instruções:** execute o programa já montado.
+
+**Dica:** não precisa mudar nada, só rodar.
+
+#### FIXAÇÃO 1.1
+
+**Instruções:** troque a mensagem para Welcome to Coddy! e execute.
+
+**Dica:** mexa só no texto entre aspas.
 
 ```go
 package main
@@ -32,7 +38,8 @@ func main() {
 }
 ```
 
-PONTO 2 - HELLO WORLD
+### PONTO 2 - HELLO WORLD
+
 fmt.Println mostra texto na tela. Go diferencia maiúsculas de minúsculas.
 
 ```go
@@ -45,13 +52,17 @@ func main() {
 }
 ```
 
-DESAFIO
-Instruções: escreva a impressão da saudação clássica.
-Dica: use fmt.Println com P maiúsculo.
+#### DESAFIO
 
-FIXAÇÃO 2.1
-Instruções: imprima Hello, Caio!
-Dica: mesmo modelo, só muda o texto.
+**Instruções:** escreva a impressão da saudação clássica.
+
+**Dica:** use fmt.Println com P maiúsculo.
+
+#### FIXAÇÃO 2.1
+
+**Instruções:** imprima Hello, Caio!
+
+**Dica:** mesmo modelo, só muda o texto.
 
 ```go
 package main
@@ -63,9 +74,11 @@ func main() {
 }
 ```
 
-FIXAÇÃO 2.2
-Instruções: imprima Estou aprendendo Go.
-Dica: texto entre aspas duplas.
+#### FIXAÇÃO 2.2
+
+**Instruções:** imprima Estou aprendendo Go.
+
+**Dica:** texto entre aspas duplas.
 
 ```go
 package main
@@ -77,7 +90,8 @@ func main() {
 }
 ```
 
-PONTO 3 - PRINTLN
+### PONTO 3 - PRINTLN
+
 Println imprime vários valores separados por espaço e pula linha.
 
 ```go
@@ -90,13 +104,17 @@ func main() {
 }
 ```
 
-DESAFIO
-Instruções: complete para sair Alex 25 coding.
-Dica: texto entre aspas, número sem aspas, separados por vírgula.
+#### DESAFIO
 
-FIXAÇÃO 3.1
-Instruções: complete para sair Caio 26 Recife.
-Dica: nome e cidade são strings, idade é número.
+**Instruções:** complete para sair Alex 25 coding.
+
+**Dica:** texto entre aspas, número sem aspas, separados por vírgula.
+
+#### FIXAÇÃO 3.1
+
+**Instruções:** complete para sair Caio 26 Recife.
+
+**Dica:** nome e cidade são strings, idade é número.
 
 ```go
 package main
@@ -108,9 +126,11 @@ func main() {
 }
 ```
 
-FIXAÇÃO 3.2
-Instruções: imprima nome e idade na mesma chamada.
-Dica: dois argumentos separados por vírgula.
+#### FIXAÇÃO 3.2
+
+**Instruções:** imprima nome e idade na mesma chamada.
+
+**Dica:** dois argumentos separados por vírgula.
 
 ```go
 package main
@@ -122,7 +142,8 @@ func main() {
 }
 ```
 
-PONTO 4 - COMENTÁRIOS EM GO
+### PONTO 4 - COMENTÁRIOS EM GO
+
 // comenta uma linha. O Go ignora comentário.
 
 ```go
@@ -136,13 +157,17 @@ func main() {
 }
 ```
 
-DESAFIO
-Instruções: faça só sair Hello, Go!, comentando a linha do Goodbye!, sem apagar linhas.
-Dica: coloque // no começo da linha.
+#### DESAFIO
 
-FIXAÇÃO 4.1
-Instruções: comente a linha do Bye! para só sair Hi!
-Dica: // no começo da linha que não deve sair.
+**Instruções:** faça só sair Hello, Go!, comentando a linha do Goodbye!, sem apagar linhas.
+
+**Dica:** coloque // no começo da linha.
+
+#### FIXAÇÃO 4.1
+
+**Instruções:** comente a linha do Bye! para só sair Hi!
+
+**Dica:** // no começo da linha que não deve sair.
 
 ```go
 package main
@@ -155,9 +180,11 @@ func main() {
 }
 ```
 
-FIXAÇÃO 4.2
-Instruções: escreva um comentário acima do código explicando o que ele faz.
-Dica: comentário começa com //.
+#### FIXAÇÃO 4.2
+
+**Instruções:** escreva um comentário acima do código explicando o que ele faz.
+
+**Dica:** comentário começa com //.
 
 ```go
 package main
@@ -170,10 +197,13 @@ func main() {
 }
 ```
 
-FIXAÇÃO EXTRA - NÃO TEM NA PLATAFORMA
-FIXAÇÃO 1.2
-Instruções: troque a mensagem para Bora aprender Go! e execute.
-Dica: só o texto entre aspas.
+### FIXAÇÃO EXTRA - NÃO TEM NA PLATAFORMA
+
+#### FIXAÇÃO 1.2
+
+**Instruções:** troque a mensagem para Bora aprender Go! e execute.
+
+**Dica:** só o texto entre aspas.
 
 ```go
 package main
@@ -185,9 +215,11 @@ func main() {
 }
 ```
 
-FIXAÇÃO 2.3
-Instruções: imprima Boa tarde, Recife!
-Dica: fmt.Println com o texto entre aspas.
+#### FIXAÇÃO 2.3
+
+**Instruções:** imprima Boa tarde, Recife!
+
+**Dica:** fmt.Println com o texto entre aspas.
 
 ```go
 package main
@@ -199,9 +231,11 @@ func main() {
 }
 ```
 
-FIXAÇÃO 3.3
-Instruções: complete para sair Go 2026 Recife.
-Dica: texto, número, texto, separados por vírgula.
+#### FIXAÇÃO 3.3
+
+**Instruções:** complete para sair Go 2026 Recife.
+
+**Dica:** texto, número, texto, separados por vírgula.
 
 ```go
 package main
@@ -213,9 +247,11 @@ func main() {
 }
 ```
 
-FIXAÇÃO 4.3
-Instruções: comente a linha do Tchau! para só sair Oi, Go!
-Dica: // no começo da linha que não deve sair.
+#### FIXAÇÃO 4.3
+
+**Instruções:** comente a linha do Tchau! para só sair Oi, Go!
+
+**Dica:** // no começo da linha que não deve sair.
 
 ```go
 package main
@@ -228,5 +264,6 @@ func main() {
 }
 ```
 
-QUESTÃO DESAFIO DO TÓPICO
-Instruções: sem olhar os exemplos acima, monte o programa do zero que apresente você para a turma: comente no topo o que o programa faz, imprima uma saudação com seu nome, depois sua cidade e por fim uma frase dizendo o que você quer aprender em Go. Pense na ordem das linhas, no que é texto e no que precisa de aspas, e confira maiúsculas e minúsculas antes de rodar. Saída esperada em 3 linhas, uma informação por linha.
+### QUESTÃO DESAFIO DO TÓPICO
+
+**Instruções:** sem olhar os exemplos acima, monte o programa do zero que apresente você para a turma: comente no topo o que o programa faz, imprima uma saudação com seu nome, depois sua cidade e por fim uma frase dizendo o que você quer aprender em Go. Pense na ordem das linhas, no que é texto e no que precisa de aspas, e confira maiúsculas e minúsculas antes de rodar. Saída esperada em 3 linhas, uma informação por linha.
