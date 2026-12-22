@@ -1,12 +1,8 @@
-# Introdução ao Go — lista de exercícios
+Coddy - Go - Seção 1: Fundamentos
+Tópico 1: Introdução ao Go
 
-**Material de referência:** Coddy — *Go — Seção 1: Fundamentos*, Tópico 1: *Introdução ao Go*.
-
-Esta pasta reúne exercícios e anotações baseados nesse tópico. Os enunciados foram organizados para este repositório, os arquivos `.go` contêm as práticas feitas aqui e os exercícios marcados como **extra** foram criados para continuar a fixação fora da plataforma.
-
-## Ponto 1 — O que é Go?
-
-Go é uma linguagem simples, rápida e compilada. Um programa executável começa com `package main` e tem uma função `main`.
+PONTO 1 - O QUE É GO?
+Go é uma linguagem simples, rápida e compilada. Todo programa começa com package main e a função main.
 
 ```go
 package main
@@ -14,89 +10,223 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("Welcome to Go!")
+    fmt.Println("Welcome to Go!")
 }
 ```
 
-### Desafio
+DESAFIO
+Instruções: execute o programa já montado.
+Dica: não precisa mudar nada, só rodar.
 
-Execute o programa já montado. Não é necessário alterar o código.
+FIXAÇÃO 1.1
+Instruções: troque a mensagem para Welcome to Coddy! e execute.
+Dica: mexa só no texto entre aspas.
 
-### Fixação 1.1
+```go
+package main
 
-Troque a mensagem para `Welcome to Coddy!` e execute. Altere somente o texto entre aspas.
+import "fmt"
 
-### Fixação extra 1.2
+func main() {
+    fmt.Println("Welcome to Go!")
+}
+```
 
-Troque a mensagem para `Bora aprender Go!` e execute. Altere somente o texto entre aspas.
+PONTO 2 - HELLO WORLD
+fmt.Println mostra texto na tela. Go diferencia maiúsculas de minúsculas.
 
-## Ponto 2 — Hello, World!
+```go
+package main
 
-`fmt.Println` mostra texto na tela. Go diferencia letras maiúsculas e minúsculas.
+import "fmt"
 
-### Desafio
+func main() {
+    // TODO: imprima Hello, World!
+}
+```
 
-Escreva a impressão da saudação clássica `Hello, World!`. Use `fmt.Println`, com `P` maiúsculo.
+DESAFIO
+Instruções: escreva a impressão da saudação clássica.
+Dica: use fmt.Println com P maiúsculo.
 
-### Fixação 2.1
+FIXAÇÃO 2.1
+Instruções: imprima Hello, Caio!
+Dica: mesmo modelo, só muda o texto.
 
-Imprima `Hello, Caio!`, seguindo o mesmo modelo e trocando o texto.
+```go
+package main
 
-### Fixação 2.2
+import "fmt"
 
-Imprima `Estou aprendendo Go.`. Coloque o texto entre aspas duplas.
+func main() {
+    // TODO: imprima Hello, Caio!
+}
+```
 
-### Fixação extra 2.3
+FIXAÇÃO 2.2
+Instruções: imprima Estou aprendendo Go.
+Dica: texto entre aspas duplas.
 
-Imprima `Boa tarde, Recife!` com `fmt.Println`.
+```go
+package main
 
-## Ponto 3 — Println
+import "fmt"
 
-`Println` pode imprimir vários valores separados por espaços e termina a saída com uma quebra de linha.
+func main() {
+    // TODO: imprima a frase
+}
+```
 
-### Desafio
+PONTO 3 - PRINTLN
+Println imprime vários valores separados por espaço e pula linha.
 
-Complete `fmt.Println(?, ?, ?)` para imprimir `Alex 25 coding`. Strings ficam entre aspas; o número fica sem aspas.
+```go
+package main
 
-### Fixação 3.1
+import "fmt"
 
-Complete `fmt.Println(?, ?, ?)` para imprimir `Caio 26 Recife`. Nome e cidade são strings; idade é número.
+func main() {
+    fmt.Println(?, ?, ?)
+}
+```
 
-### Fixação 3.2
+DESAFIO
+Instruções: complete para sair Alex 25 coding.
+Dica: texto entre aspas, número sem aspas, separados por vírgula.
 
-Imprima um nome e uma idade na mesma chamada de `fmt.Println`, usando dois argumentos separados por vírgula.
+FIXAÇÃO 3.1
+Instruções: complete para sair Caio 26 Recife.
+Dica: nome e cidade são strings, idade é número.
 
-### Fixação extra 3.3
+```go
+package main
 
-Complete `fmt.Println(?, ?, ?)` para imprimir `Go 2026 Recife`. Use texto, número e texto, separados por vírgulas.
+import "fmt"
 
-## Ponto 4 — Comentários em Go
+func main() {
+    fmt.Println(?, ?, ?)
+}
+```
 
-`//` inicia um comentário de uma linha. O Go ignora o comentário ao executar o programa.
+FIXAÇÃO 3.2
+Instruções: imprima nome e idade na mesma chamada.
+Dica: dois argumentos separados por vírgula.
 
-### Desafio
+```go
+package main
 
-Faça o programa imprimir somente `Hello, Go!`, comentando a linha de `Goodbye!` sem apagá-la. Coloque `//` no começo da linha.
+import "fmt"
 
-### Fixação 4.1
+func main() {
+    fmt.Println(?, ?)
+}
+```
 
-Comente a linha que imprime `Bye!` para que o programa imprima somente `Hi!`.
+PONTO 4 - COMENTÁRIOS EM GO
+// comenta uma linha. O Go ignora comentário.
 
-### Fixação 4.2
+```go
+package main
 
-Escreva, acima da instrução de impressão, um comentário explicando o que o código faz.
+import "fmt"
 
-### Fixação extra 4.3
+func main() {
+    fmt.Println("Hello, Go!")
+    fmt.Println("Goodbye!")
+}
+```
 
-Comente a linha que imprime `Tchau!` para que o programa imprima somente `Oi, Go!`.
+DESAFIO
+Instruções: faça só sair Hello, Go!, comentando a linha do Goodbye!, sem apagar linhas.
+Dica: coloque // no começo da linha.
 
-## Questão desafio do tópico
+FIXAÇÃO 4.1
+Instruções: comente a linha do Bye! para só sair Hi!
+Dica: // no começo da linha que não deve sair.
 
-Sem consultar os exemplos acima, monte um programa do zero que apresente você à turma. Escreva um comentário no topo explicando o que o programa faz; imprima uma saudação com seu nome, depois sua cidade e, por fim, uma frase sobre o que quer aprender em Go. A saída deve ter três linhas, com uma informação em cada linha.
+```go
+package main
 
-Confira a ordem das linhas, o uso de aspas nos textos e as letras maiúsculas e minúsculas antes de executar.
+import "fmt"
 
-## Arquivos de prática
+func main() {
+    fmt.Println("Hi!")
+    fmt.Println("Bye!")
+}
+```
 
-- [`desafio.go`](desafio.go): apresentação pessoal usando comentários e `fmt.Println`.
-- `intro1.go` a `intro8.go`: exemplos e exercícios de introdução praticados neste módulo.
+FIXAÇÃO 4.2
+Instruções: escreva um comentário acima do código explicando o que ele faz.
+Dica: comentário começa com //.
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    // TODO: seu comentário aqui
+    fmt.Println("Go")
+}
+```
+
+FIXAÇÃO EXTRA - NÃO TEM NA PLATAFORMA
+FIXAÇÃO 1.2
+Instruções: troque a mensagem para Bora aprender Go! e execute.
+Dica: só o texto entre aspas.
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    fmt.Println("Welcome to Go!")
+}
+```
+
+FIXAÇÃO 2.3
+Instruções: imprima Boa tarde, Recife!
+Dica: fmt.Println com o texto entre aspas.
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    // TODO: imprima a frase
+}
+```
+
+FIXAÇÃO 3.3
+Instruções: complete para sair Go 2026 Recife.
+Dica: texto, número, texto, separados por vírgula.
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    fmt.Println(?, ?, ?)
+}
+```
+
+FIXAÇÃO 4.3
+Instruções: comente a linha do Tchau! para só sair Oi, Go!
+Dica: // no começo da linha que não deve sair.
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    fmt.Println("Oi, Go!")
+    fmt.Println("Tchau!")
+}
+```
+
+QUESTÃO DESAFIO DO TÓPICO
+Instruções: sem olhar os exemplos acima, monte o programa do zero que apresente você para a turma: comente no topo o que o programa faz, imprima uma saudação com seu nome, depois sua cidade e por fim uma frase dizendo o que você quer aprender em Go. Pense na ordem das linhas, no que é texto e no que precisa de aspas, e confira maiúsculas e minúsculas antes de rodar. Saída esperada em 3 linhas, uma informação por linha.
