@@ -2,8 +2,6 @@
 
 ## Tópico 2: Variáveis e Tipos de Dados Básicos
 
-### Até o ponto 6: Strings
-
 ### PONTO 1 - VARIÁVEL
 
 Variável guarda valor com nome. Declare com var nome tipo = valor.
