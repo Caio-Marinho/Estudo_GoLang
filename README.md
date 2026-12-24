@@ -1,42 +1,52 @@
 # Estudo GoLang
 
-Repositório de estudos e exercícios em **Go (Golang)**. Aqui ficam anotações, questões e exemplos práticos organizados para acompanhar minha evolução na linguagem.
+Repositório pessoal de estudos de **Go (Golang)**. Reúne material organizado por tópicos, exemplos e exercícios para acompanhar o aprendizado desde os fundamentos.
 
-## Conteúdo
+## Navegação
 
-- Fundamentos da linguagem
-- Exercícios e soluções
-- Exemplos de projetos Go
+### Seção 1 — Fundamentos
 
-## Instalação do Go
+| Tópico | Conteúdo |
+| --- | --- |
+| [001 — Introdução ao Go](exercicios/001%20-%20introdu%C3%A7%C3%A3o/README.md) | `package main`, função `main`, `fmt.Println` e comentários. |
+| [002 — Variáveis e tipos básicos](exercicios/002%20-%20variaveis_e_tipo/README.md) | Declaração, inferência, tipos básicos, valores zero, constantes e nomes de variáveis. |
+| [003 — Operadores básicos](exercicios/003%20-%20Operadores%20B%C3%A1sicos/README.md) | Operações aritméticas, divisão, módulo, atribuições, incremento e decremento. |
 
-Instale o Go para o seu sistema operacional e abra um terminal novo depois da instalação.
+Cada tópico tem um README com explicações e instruções. Os arquivos `.go` guardam os exemplos e exercícios correspondentes.
+
+## Créditos do material
+
+Os tópicos e desafios de Go desta seção foram estudados a partir do curso interativo de [Go da Coddy](https://coddy.tech/landing/go). As anotações, exemplos e soluções deste repositório foram organizados e adaptados para meu estudo. A Coddy é a fonte do material de aprendizagem; este repositório é um registro pessoal e não é uma publicação oficial da plataforma.
+
+## Instalar o Go
+
+Escolha as instruções do seu sistema. Depois da instalação, abra um terminal novo e confira se o comando `go` está disponível.
 
 ### Windows
 
 1. Acesse a [página oficial de downloads do Go](https://go.dev/dl/).
 2. Baixe o instalador `.msi` para Windows e siga as instruções.
-3. Abra o PowerShell ou o Prompt de Comando e confira a instalação:
+3. No PowerShell ou Prompt de Comando, confira a instalação:
 
 ```powershell
 go version
 ```
 
-### Linux (Snap)
+### Linux — Snap
 
-No Ubuntu, o Snap normalmente já vem instalado. Instale o Go com:
+No Ubuntu, instale o Go pelo Snap:
 
 ```bash
 sudo snap install go --classic
 ```
 
-Confira a instalação:
+Confira a versão instalada:
 
 ```bash
 go version
 ```
 
-Para atualizar o Go instalado pelo Snap:
+Para atualizar:
 
 ```bash
 sudo snap refresh go
@@ -45,8 +55,8 @@ sudo snap refresh go
 ### macOS
 
 1. Acesse a [página oficial de downloads do Go](https://go.dev/dl/).
-2. Baixe o pacote `.pkg` para macOS e siga o instalador.
-3. Abra o Terminal e confira a instalação:
+2. Baixe o pacote `.pkg` para macOS e siga as instruções do instalador.
+3. No Terminal, confira a instalação:
 
 ```bash
 go version
@@ -54,18 +64,18 @@ go version
 
 ## Conferir a configuração
 
-O instalador configura o comando `go` no `PATH`. Confira a versão e os caminhos usados pelo Go:
+Veja a versão e os caminhos usados pelo Go:
 
 ```bash
 go version
 go env GOPATH GOROOT
 ```
 
-No Windows, os mesmos comandos podem ser usados no PowerShell. Por padrão, o Go guarda ferramentas instaladas em `~/go/bin` no Linux e macOS, ou `%USERPROFILE%\go\bin` no Windows. Se instalar ferramentas com `go install` e quiser chamá-las pelo nome, adicione essa pasta ao `PATH`.
+O Go guarda ferramentas instaladas com `go install` em `~/go/bin` no Linux e macOS, ou `%USERPROFILE%\go\bin` no Windows. Para executar essas ferramentas pelo nome, adicione a pasta correspondente ao `PATH`.
 
 ## Criar e executar um projeto
 
-Crie uma pasta para o projeto e inicialize um módulo. Troque `meu-projeto` pelo nome desejado:
+Crie uma pasta, inicialize um módulo e entre nela. Substitua `meu-projeto` pelo nome desejado:
 
 ```bash
 mkdir meu-projeto
@@ -73,7 +83,7 @@ cd meu-projeto
 go mod init meu-projeto
 ```
 
-Crie um arquivo chamado `main.go` com este conteúdo:
+Crie `main.go`:
 
 ```go
 package main
@@ -91,18 +101,18 @@ Execute o programa:
 go run .
 ```
 
-Para compilar um executável:
+Para gerar um executável:
 
 ```bash
 go build
 ```
 
-## Links úteis
+## Referências
 
 - [Instalação oficial do Go](https://go.dev/doc/install)
 - [Tutorial oficial: primeiros passos](https://go.dev/doc/tutorial/getting-started)
-- [Referência da linguagem](https://go.dev/ref/spec)
+- [Referência da linguagem Go](https://go.dev/ref/spec)
 
 ---
 
-Feito para aprender, praticar e guardar a jornada com Go. 🐹
+Feito para aprender, praticar e registrar a jornada com Go. 🐹

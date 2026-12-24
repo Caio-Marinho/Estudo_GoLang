@@ -1,4 +1,4 @@
-# Coddy - Go - Seção 1: Fundamentos
+# Go - Seção 1: Fundamentos
 
 ## Tópico 1: Introdução ao Go
 

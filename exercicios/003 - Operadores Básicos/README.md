@@ -1,4 +1,4 @@
-# Coddy - Go - Seção 1: Fundamentos
+# Go - Seção 1: Fundamentos
 
 ## Tópico 3: Operadores Básicos
 
