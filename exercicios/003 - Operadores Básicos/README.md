@@ -1,0 +1,249 @@
+# Coddy - Go - Seção 1: Fundamentos
+
+## Tópico 3: Operadores Básicos
+
+### PONTO 1 - OPERADORES ARITMÉTICOS
+
+`+` soma, `-` subtrai e `*` multiplica números. O resultado pode ser guardado em variável e impresso com `fmt.Println`.
+
+**Exemplo:**
+
+```go
+a := 10
+b := 3
+result := a + b
+fmt.Println(result) // 13
+```
+
+#### FIXAÇÃO 1.1 - JÁ RESPONDIDA
+
+**Instruções:** some 7 e 5, guarde em `result` e imprima.
+
+**Resposta:**
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    result := 7 + 5
+    fmt.Println(result) // 12
+}
+```
+
+#### FIXAÇÃO 1.2 - JÁ RESPONDIDA
+
+**Instruções:** multiplique `price` 20 por `quantity` 3 e imprima o total.
+
+**Resposta:**
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    price := 20
+    quantity := 3
+    total := price * quantity
+    fmt.Println(total) // 60
+}
+```
+
+### PONTO 2 - OPERADOR DE DIVISÃO
+
+`/` divide o valor da esquerda pelo da direita. Com inteiros, Go trunca a parte decimal: `10 / 3` vale 3. Com `float`, mantém as casas decimais: `10.0 / 3.0` vale aproximadamente 3.333.
+
+**Exemplo:**
+
+```go
+result := 10 / 3
+fmt.Println(result) // 3
+```
+
+#### FIXAÇÃO 2.1 - JÁ RESPONDIDA
+
+**Instruções:** divida 20 por 4 com inteiros e imprima.
+
+**Resposta:**
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    result := 20 / 4
+    fmt.Println(result) // 5
+}
+```
+
+#### FIXAÇÃO 2.2 - JÁ RESPONDIDA
+
+**Instruções:** divida 10.0 por 4.0 e imprima com decimal.
+
+**Resposta:**
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    result := 10.0 / 4.0
+    fmt.Println(result) // 2.5
+}
+```
+
+### PONTO 3 - O OPERADOR MÓDULO
+
+`%` devolve o resto da divisão inteira. Serve, por exemplo, para saber se um número é par: `n % 2 == 0`.
+
+**Exemplo:**
+
+```go
+result := 10 % 3
+fmt.Println(result) // 1
+```
+
+#### FIXAÇÃO 3.1 - JÁ RESPONDIDA
+
+**Instruções:** calcule o resto de 17 dividido por 5.
+
+**Resposta:**
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    result := 17 % 5
+    fmt.Println(result) // 2
+}
+```
+
+### PONTO 4 - OPERADOR DE ATRIBUIÇÃO
+
+`:=` declara a variável e infere o tipo. Depois, `=` troca o valor de uma variável já declarada.
+
+**Exemplo:**
+
+```go
+x := 10
+x = 20
+fmt.Println(x) // 20
+```
+
+#### FIXAÇÃO 4.1 - JÁ RESPONDIDA
+
+**Instruções:** declare `score` com 50, troque para 80 e imprima.
+
+**Resposta:**
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    score := 50
+    score = 80
+    fmt.Println(score) // 80
+}
+```
+
+### PONTO 5 - OPERADORES DE ATRIBUIÇÃO COMPOSTA
+
+`+=`, `-=`, `*=`, `/=` e `%=` fazem a operação e guardam o resultado na própria variável. `x += 5` é o mesmo que `x = x + 5`.
+
+**Exemplo:**
+
+```go
+x := 10
+x += 5
+fmt.Println(x) // 15
+```
+
+#### FIXAÇÃO 5.1 - JÁ RESPONDIDA
+
+**Instruções:** comece com `balance` 100, some 50 com `+=`, tire 30 com `-=` e imprima.
+
+**Resposta:**
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    balance := 100
+    balance += 50
+    balance -= 30
+    fmt.Println(balance) // 120
+}
+```
+
+### PONTO 6 - INCREMENTO E DECREMENTO
+
+`x++` soma 1 e `x--` tira 1. Em Go, são instruções e não podem ser usadas dentro de outra expressão ou atribuição.
+
+**Exemplo:**
+
+```go
+x := 5
+x++
+fmt.Println(x) // 6
+```
+
+#### FIXAÇÃO 6.1 - JÁ RESPONDIDA
+
+**Instruções:** `counter` começa em 0; incremente duas vezes, decremente uma vez e imprima.
+
+**Resposta:**
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    counter := 0
+    counter++
+    counter++
+    counter--
+    fmt.Println(counter) // 1
+}
+```
+
+### PONTO 7 - RECAPITULAÇÃO - CÁLCULOS
+
+Revisão dos operadores aritméticos, divisão, módulo, atribuição, atribuição composta, incremento e decremento, respeitando a ordem das operações e os parênteses.
+
+**Exemplo:**
+
+```go
+result := (2 + 3) * 4
+fmt.Println(result) // 20
+```
+
+#### DESAFIO ÚNICO DO TÓPICO
+
+Sem exemplo montado, só as instruções. Monte tudo do zero, pensando na ordem e nos tipos.
+
+1. Uma loja vende 3 itens a 25 cada e dá 10% de desconto no total. Calcule e imprima o valor final. Veja a solução em [Q1.go](Q1.go).
+2. Divida 100 reais igualmente entre 3 pessoas usando `float` e imprima quanto cada uma recebe como número inteiro; depois, calcule com módulo o resto inteiro de 100 por 3 e imprima. Veja a solução em [Q2.go](Q2.go).
+3. Comece com `pontos` 10, some 5 com atribuição composta, multiplique por 2 com atribuição composta, tire 4 e imprima. Veja a solução em [Q3.go](Q3.go).
+4. Comece com `vidas` 3, decremente uma vez, incremente duas vezes e imprima. Explique em um comentário por que o resultado é esse. Veja a solução em [Q4.go](Q4.go).
+5. Calcule `(8 + 2) * 3 - 10 / 2` e imprima, pensando na ordem em que Go resolve as operações e em como os parênteses mudam o resultado. Veja a solução em [Q5.go](Q5.go).
+6. Calcule a área de um retângulo com base 12 e altura 7, além do perímetro do mesmo retângulo, e imprima os dois. Veja a solução em [Q6.go](Q6.go).
+7. Calcule a média das notas 8, 7 e 9 usando `float` e imprima a média. Veja a solução em [Q7.go](Q7.go).
+8. Converta 100 graus Celsius para Fahrenheit com a fórmula `F = C * 9 / 5 + 32`, considerando os tipos numéricos, e imprima. Veja a solução em [Q8.go](Q8.go).
+9. Um produto custa 200 e tem 15% de desconto. Calcule o desconto e o preço final e imprima. Veja a solução em [Q9.go](Q9.go).
+10. Comece com salário de 3000, aplique aumento de 10% usando atribuição composta, depois tire 200 de imposto e imprima. Veja a solução em [Q10.go](Q10.go).
+11. Calcule quantas caixas cheias de 6 cabem em 50 itens e quantos itens sobram, usando divisão e módulo, e imprima os dois valores. Veja a solução em [Q11.go](Q11.go).
+12. Calcule a velocidade média de uma distância de 240 km percorrida em 3 horas usando `float` e imprima. Veja a solução em [Q12.go](Q12.go).
+13. Calcule o IMC com peso 80 e altura 1.73 usando a fórmula `peso / (altura * altura)` e imprima. Veja a solução em [Q13.go](Q13.go).
+14. Calcule os juros simples de 1000 a 5% ao mês por 4 meses usando a fórmula `capital * taxa * tempo`; imprima os juros e o total. Veja a solução em [Q14.go](Q14.go).
+15. Calcule o troco de uma compra de 37 paga com 50. Depois, divida o troco igualmente entre 2 pessoas usando `float` e imprima o troco e a parte de cada pessoa. Veja a solução em [Q15.go](Q15.go).
