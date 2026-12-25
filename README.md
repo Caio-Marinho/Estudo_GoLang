@@ -4,13 +4,9 @@ Repositório pessoal de estudos de **Go (Golang)**. Reúne material organizado p
 
 ## Navegação
 
-### Seção 1 — Fundamentos
+### Seção 01 — Fundamentos
 
-| Tópico | Conteúdo |
-| --- | --- |
-| [001 — Introdução ao Go](exercicios/001%20-%20introdu%C3%A7%C3%A3o/README.md) | `package main`, função `main`, `fmt.Println` e comentários. |
-| [002 — Variáveis e tipos básicos](exercicios/002%20-%20variaveis_e_tipo/README.md) | Declaração, inferência, tipos básicos, valores zero, constantes e nomes de variáveis. |
-| [003 — Operadores básicos](exercicios/003%20-%20Operadores%20B%C3%A1sicos/README.md) | Operações aritméticas, divisão, módulo, atribuições, incremento e decremento. |
+O índice e os tópicos desta seção estão na pasta [Seção 01 - Fundamentos](Se%C3%A7%C3%A3o%2001%20-%20Fundamentos/README.md).
 
 Cada tópico tem um README com explicações e instruções. Os arquivos `.go` guardam os exemplos e exercícios correspondentes.
 
@@ -109,18 +105,18 @@ go build
 
 ## Executar um exercício
 
-Cada arquivo `.go` dentro de `exercicios` é um programa independente e tem seu próprio `package main` e `func main`. Execute um arquivo por vez, a partir da raiz do repositório.
+Cada arquivo `.go` dentro dos tópicos da Seção 01 é um programa independente e tem seu próprio `package main` e `func main`. Execute um arquivo por vez, a partir da raiz do repositório.
 
 No Linux ou macOS:
 
 ```bash
-go run "./exercicios/001 - introdução/intro1.go"
+go run "./Seção 01 - Fundamentos/001 - introdução/intro1.go"
 ```
 
 No Windows PowerShell:
 
 ```powershell
-go run ".\exercicios\001 - introdução\intro1.go"
+go run ".\Seção 01 - Fundamentos\001 - introdução\intro1.go"
 ```
 
 Troque o caminho pelo arquivo que deseja estudar. As aspas são necessárias porque alguns nomes de pastas têm espaços. Não use `go run .` dentro de uma pasta de tópico: o Go tentaria compilar todos os arquivos daquela pasta juntos, e as várias funções `main` entrariam em conflito.
