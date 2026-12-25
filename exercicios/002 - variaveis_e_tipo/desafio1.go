@@ -3,7 +3,7 @@ package main
 
 import "fmt"
 
-func main(){
+func main() {
 	var saudacao string = "Olá"
 	nome := "João"
 	sobrenome := "Silva"
@@ -11,13 +11,10 @@ func main(){
 	altura := 1.75
 	var aprendendoGo bool = true
 
-	// Imprime a ficha da pessoa
-	fmt.Println(saudacao,nome,sobrenome,idade,altura,aprendendoGo)
-
 	// Troca o nome por outro
 	nome = "Maria"
 
-	// Imprime a ficha da pessoa
+	// Imprime a ficha atualizada, uma informação por linha
 	fmt.Println(saudacao)
 	fmt.Println(nome)
 	fmt.Println(sobrenome)

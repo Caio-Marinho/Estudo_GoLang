@@ -5,6 +5,7 @@ package main
 import "fmt"
 
 func main() {
-    //fmt.Println("Hello, Go!")
-    fmt.Println("Goodbye!")
+	// Exibe a saudação e deixa a segunda impressão desativada.
+	fmt.Println("Hello, Go!")
+	//fmt.Println("Goodbye!")
 }
