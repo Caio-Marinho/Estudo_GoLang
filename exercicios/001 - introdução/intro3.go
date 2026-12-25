@@ -6,6 +6,6 @@ package main
 import "fmt"
 
 func main() {
-    // TODO: imprima Hello, Caio!
-	fmt.Println("Hello, Caio!");
+	// Cumprimenta Caio usando fmt.Println.
+	fmt.Println("Hello, Caio!")
 }

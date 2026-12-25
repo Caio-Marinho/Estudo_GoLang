@@ -6,6 +6,6 @@ package main
 import "fmt"
 
 func main() {
-    // TODO: imprima Hello, World!
-	fmt.Println("Hello, World!");
+	// Exibe a saudação clássica no terminal.
+	fmt.Println("Hello, World!")
 }

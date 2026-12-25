@@ -7,8 +7,8 @@ package main
 import "fmt"
 
 // função main, principal função do codigo
-func main(){
-	fmt.Println("Olá, meu nome é","Caio") // imprime o nome
-	fmt.Println("Eu moro em","Recife") // imprime a cidade
-	fmt.Println("Quero aprender Go!") // imprime o que quer aprender
+func main() {
+	fmt.Println("Olá, meu nome é", "Caio") // imprime o nome
+	fmt.Println("Eu moro em", "Recife")    // imprime a cidade
+	fmt.Println("Quero aprender Go!")      // imprime o que quer aprender
 }

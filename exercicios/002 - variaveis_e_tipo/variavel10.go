@@ -7,8 +7,10 @@ package main
 import "fmt"
 
 func main() {
-    userName := "Alex"
-    totalPrice := 49.9
-    fmt.Println(userName)
-    fmt.Println(totalPrice)
+	// Usa nomes camelCase para as variáveis locais.
+	userName := "Alex"
+	totalPrice := 49.9
+	// Exibe os valores associados aos nomes.
+	fmt.Println(userName)
+	fmt.Println(totalPrice)
 }

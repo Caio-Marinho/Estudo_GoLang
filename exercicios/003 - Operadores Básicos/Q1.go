@@ -7,11 +7,14 @@ package main
 import "fmt"
 
 func main() {
+	// Guarda a quantidade, o preço unitário e a taxa de desconto.
 	var totalItens float64 = 3
 	var valorItem float64 = 25
 	var desconto float64 = 0.1
+	// Calcula o total antes e depois do desconto.
 	var totalPagoBruto float64 = totalItens * valorItem
 	valorFinal := totalPagoBruto - (totalPagoBruto * desconto)
 
+	// Mostra o valor final da compra.
 	fmt.Println("O valor final é:", valorFinal)
 }

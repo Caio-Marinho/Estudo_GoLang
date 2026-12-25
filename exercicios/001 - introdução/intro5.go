@@ -3,5 +3,6 @@ package main
 import "fmt"
 
 func main() {
-    fmt.Println("Alex", "25", "coding")
+	// Imprime nome, idade e atividade na mesma linha.
+	fmt.Println("Alex", "25", "coding")
 }

@@ -6,7 +6,8 @@ package main
 
 import "fmt"
 
-func main(){
+func main() {
+	// Guarda os dados do aluno e deixa a observação começar vazia.
 	const nomeCurso string = "Go"
 	nomeAluno := "João"
 	idade := 25
@@ -14,6 +15,7 @@ func main(){
 	aprendendo := true
 	var observacao string
 
+	// Mostra os dados e o valor zero da observação.
 	fmt.Println(nomeCurso)
 	fmt.Println(nomeAluno)
 	fmt.Println(idade)
@@ -21,6 +23,7 @@ func main(){
 	fmt.Println(aprendendo)
 	fmt.Println(observacao)
 
+	// Preenche a observação e mostra o novo valor.
 	observacao = "Aluno dedicado e interessado."
 
 	fmt.Println(observacao)

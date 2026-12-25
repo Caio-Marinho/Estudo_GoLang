@@ -3,5 +3,6 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("Caio","27");
+	// Imprime o nome e a idade separados por espaço.
+	fmt.Println("Caio", "27")
 }

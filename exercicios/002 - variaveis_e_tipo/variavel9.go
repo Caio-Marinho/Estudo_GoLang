@@ -3,9 +3,10 @@ package main
 import "fmt"
 
 func main() {
+	// Define o nome do curso e o limite de alunos como constantes.
 	const Course = "Go"
 	const MaxStudents int = 30
-    // TODO: declare as duas constantes
-    fmt.Println(Course)
-    fmt.Println(MaxStudents)
+	// Exibe os valores fixos.
+	fmt.Println(Course)
+	fmt.Println(MaxStudents)
 }
