@@ -107,6 +107,24 @@ Para gerar um executável:
 go build
 ```
 
+## Executar um exercício
+
+Cada arquivo `.go` dentro de `exercicios` é um programa independente e tem seu próprio `package main` e `func main`. Execute um arquivo por vez, a partir da raiz do repositório.
+
+No Linux ou macOS:
+
+```bash
+go run "./exercicios/001 - introdução/intro1.go"
+```
+
+No Windows PowerShell:
+
+```powershell
+go run ".\exercicios\001 - introdução\intro1.go"
+```
+
+Troque o caminho pelo arquivo que deseja estudar. As aspas são necessárias porque alguns nomes de pastas têm espaços. Não use `go run .` dentro de uma pasta de tópico: o Go tentaria compilar todos os arquivos daquela pasta juntos, e as várias funções `main` entrariam em conflito.
+
 ## Referências
 
 - [Instalação oficial do Go](https://go.dev/doc/install)
