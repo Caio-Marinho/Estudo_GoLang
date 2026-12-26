@@ -233,17 +233,32 @@ fmt.Println(result) // 20
 Sem exemplo montado, só as instruções. Monte tudo do zero, pensando na ordem e nos tipos.
 
 1. Uma loja vende 3 itens a 25 cada e dá 10% de desconto no total. Calcule e imprima o valor final. Veja a solução em [Q1.go](Q1.go).
+   **Saída esperada / observação:** O valor final é: 67.5.
 2. Divida 100 reais igualmente entre 3 pessoas usando `float` e imprima quanto cada uma recebe como número inteiro; depois, calcule com módulo o resto inteiro de 100 por 3 e imprima. Veja a solução em [Q2.go](Q2.go).
+   **Saída esperada / observação:** Cada pessoa recebe: 33; resto inteiro da divisão: 1. A parte por pessoa é truncada para inteiro na impressão.
 3. Comece com `pontos` 10, some 5 com atribuição composta, multiplique por 2 com atribuição composta, tire 4 e imprima. Veja a solução em [Q3.go](Q3.go).
+   **Saída esperada / observação:** Valor final de pontos: 26.
 4. Comece com `vidas` 3, decremente uma vez, incremente duas vezes e imprima. Explique em um comentário por que o resultado é esse. Veja a solução em [Q4.go](Q4.go).
+   **Saída esperada / observação:** Valor final de vidas: 4.
 5. Calcule `(8 + 2) * 3 - 10 / 2` e imprima, pensando na ordem em que Go resolve as operações e em como os parênteses mudam o resultado. Veja a solução em [Q5.go](Q5.go).
+   **Saída esperada / observação:** Resultado: 25.
 6. Calcule a área de um retângulo com base 12 e altura 7, além do perímetro do mesmo retângulo, e imprima os dois. Veja a solução em [Q6.go](Q6.go).
+   **Saída esperada / observação:** Área: 84; perímetro: 38.
 7. Calcule a média das notas 8, 7 e 9 usando `float` e imprima a média. Veja a solução em [Q7.go](Q7.go).
+   **Saída esperada / observação:** A média das notas é: 8.
 8. Converta 100 graus Celsius para Fahrenheit com a fórmula `F = C * 9 / 5 + 32`, considerando os tipos numéricos, e imprima. Veja a solução em [Q8.go](Q8.go).
+   **Saída esperada / observação:** Temperatura em Fahrenheit: 212.
 9. Um produto custa 200 e tem 15% de desconto. Calcule o desconto e o preço final e imprima. Veja a solução em [Q9.go](Q9.go).
+   **Saída esperada / observação:** Desconto: 30; preço final: 170.
 10. Comece com salário de 3000, aplique aumento de 10% usando atribuição composta, depois tire 200 de imposto e imprima. Veja a solução em [Q10.go](Q10.go).
+   **Saída esperada / observação:** Salário após aumento e imposto: 3100.
 11. Calcule quantas caixas cheias de 6 cabem em 50 itens e quantos itens sobram, usando divisão e módulo, e imprima os dois valores. Veja a solução em [Q11.go](Q11.go).
+   **Saída esperada / observação:** Caixas cheias: 8; itens restantes: 2.
 12. Calcule a velocidade média de uma distância de 240 km percorrida em 3 horas usando `float` e imprima. Veja a solução em [Q12.go](Q12.go).
+   **Saída esperada / observação:** A velocidade média é: 80 km/h.
 13. Calcule o IMC com peso 80 e altura 1.73 usando a fórmula `peso / (altura * altura)` e imprima. Veja a solução em [Q13.go](Q13.go).
+   **Saída esperada / observação:** O IMC é: 26.729927 (aproximadamente; o cálculo usa float32).
 14. Calcule os juros simples de 1000 a 5% ao mês por 4 meses usando a fórmula `capital * taxa * tempo`; imprima os juros e o total. Veja a solução em [Q14.go](Q14.go).
+   **Saída esperada / observação:** Juros: 200; total: 1200.
 15. Calcule o troco de uma compra de 37 paga com 50. Depois, divida o troco igualmente entre 2 pessoas usando `float` e imprima o troco e a parte de cada pessoa. Veja a solução em [Q15.go](Q15.go).
+   **Saída esperada / observação:** Troco: 13; parte de cada pessoa: 6.5.
