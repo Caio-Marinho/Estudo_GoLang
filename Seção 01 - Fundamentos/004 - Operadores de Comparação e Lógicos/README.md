@@ -146,33 +146,33 @@ fmt.Println(podePartir)        // true
 
 Os exercícios abaixo são autorais e diferentes dos enunciados da plataforma. A sequência retoma conteúdos dos tópicos 001–003 — impressão, comentários, variáveis, tipos, constantes e contas — junto com comparações e operadores lógicos. Resolva cada um em um arquivo Go separado e imprima os resultados pedidos.
 
-1. No observatório, registre em variáveis `string` os nomes de duas constelações observadas. Some as horas de observação de dois turnos e imprima se o total atingiu a meta de 5 horas; acrescente um comentário que identifique a meta.
+1. No observatório, registre em variáveis `string` os nomes de duas constelações observadas. Some as horas de observação de dois turnos e imprima se o total atingiu a meta de 5 horas; acrescente um comentário que identifique a meta. Veja a solução em [Q1.go](Q1.go).
    **Saída esperada / observação:** Constelações: Orion e Cassiopeia; total: 5 horas; atingiu a meta: true.
-2. Uma sonda começa com carga inicial zero. Some 18 unidades captadas e subtraia 5 usadas no aquecimento. Imprima a carga final e se ela é maior ou igual à reserva de 12 unidades.
+2. Uma sonda começa com carga inicial zero. Some 18 unidades captadas e subtraia 5 usadas no aquecimento. Imprima a carga final e se ela é maior ou igual à reserva de 12 unidades. Veja a solução em [Q2.go](Q2.go).
    **Saída esperada / observação:** Carga final: 13; atingiu a reserva de 12 unidades: true.
-3. Um depósito lunar tem limite constante de 40 kg. Calcule com `+` o peso de três caixas (12, 15 e 9 kg) e imprima se o carregamento ficou abaixo do limite e se alcançou exatamente 36 kg.
+3. Um depósito lunar tem limite constante de 40 kg. Calcule com `+` o peso de três caixas (12, 15 e 9 kg) e imprima se o carregamento ficou abaixo do limite e se alcançou exatamente 36 kg. Veja a solução em [Q3.go](Q3.go).
    **Saída esperada / observação:** Peso final: 36 kg; atingiu o limite de 40 kg: false; atingiu 36 kg: true.
-4. Um aquário de pesquisa precisa de 24 litros. Calcule a água produzida por 3 bombas que fornecem 8 litros cada; imprima se o volume é igual à necessidade e se é maior que 20.
+4. Um aquário de pesquisa precisa de 24 litros. Calcule a água produzida por 3 bombas que fornecem 8 litros cada; imprima se o volume é igual à necessidade e se é maior que 20. Veja a solução em [Q4.go](Q4.go).
    **Saída esperada / observação:** Volume total: 24 litros; atingiu a necessidade: true; é maior que 20 litros: true.
-5. Uma bateria solar recebe 15 pontos por painel e alimenta um farol que consome 11. Use `+=` e `-=` em uma variável de energia para dois ciclos. Imprima a energia restante e se ela ainda é maior que 10.
+5. Uma bateria solar recebe 15 pontos por painel e alimenta um farol que consome 11. Use `+=` e `-=` em uma variável de energia para dois ciclos. Imprima a energia restante e se ela ainda é maior que 10. Veja a solução em [Q5.go](Q5.go).
    **Saída esperada / observação:** Energia restante: 8; é maior que 10: false.
-6. Uma impressora de mapas tem 29 folhas e cada pacote comporta 6. Calcule pacotes completos com divisão inteira e sobras com `%`. Imprima se restou alguma folha usando `!= 0`.
+6. Uma impressora de mapas tem 29 folhas e cada pacote comporta 6. Calcule pacotes completos com divisão inteira e sobras com `%`. Imprima se restou alguma folha usando `!= 0`. Veja a solução em [Q6.go](Q6.go).
    **Saída esperada / observação:** Pacotes completos: 4; sobras: 5; restou alguma folha: true.
-7. Um elevador de carga pode partir somente quando a massa calculada (7 + 8 + 9 kg) não passa de 25 kg e a trava de segurança está confirmada. Guarde as comparações em `bool` e combine com `&&`.
+7. Um elevador de carga pode partir somente quando a massa calculada (7 + 8 + 9 kg) não passa de 25 kg e a trava de segurança está confirmada. Guarde as comparações em `bool` e combine com `&&`. Veja a solução em [Q7.go](Q7.go).
    **Saída esperada / observação:** Massa calculada: 24 kg; pode partir: true.
-8. Uma bóia de emergência transmite se o sinal do satélite ou o rádio costeiro está disponível. Defina um deles como indisponível e o outro disponível, combine com `||` e imprima uma mensagem de estado.
+8. Uma bóia de emergência transmite se o sinal do satélite ou o rádio costeiro está disponível. Defina um deles como indisponível e o outro disponível, combine com `||` e imprima uma mensagem de estado. Veja a solução em [Q8.go](Q8.go).
    **Saída esperada / observação:** Transmissão disponível: true.
-9. No estúdio de gravação, o microfone fica em mudo quando a variável `audioLiberado` é falsa. Use `!` para obter `podeGravar`, imprima os dois estados e explique com um comentário a relação entre eles.
+9. No estúdio de gravação, o microfone fica em mudo quando a variável `audioLiberado` é falsa. Use `!` para obter `podeGravar`, imprima os dois estados e explique com um comentário a relação entre eles. Veja a solução em [Q9.go](Q9.go).
    **Saída esperada / observação:** Áudio liberado: false; pode gravar: true.
-10. Um robô de estufa só rega quando o tanque tem mais de 20 ml e (o solo está seco ou o modo de teste está ativo). Use variáveis, comparações e `&&`/`||`, então imprima o resultado para 25 ml, solo úmido e teste ativo.
+10. Um robô de estufa só rega quando o tanque tem mais de 20 ml e (o solo está seco ou o modo de teste está ativo). Use variáveis, comparações e `&&`/`||`, então imprima o resultado para 25 ml, solo úmido e teste ativo. Veja a solução em [Q10.go](Q10.go).
    **Saída esperada / observação:** Tanque: 25 ml; solo seco: false; modo de teste: true; pode regar: true.
-11. Um carrinho autônomo pode avançar se o sensor frontal não detecta obstáculo ou se o operador ativou o controle manual, mas a carga precisa ser de pelo menos 30%. Calcule e imprima o resultado com parênteses explícitos.
+11. Um carrinho autônomo pode avançar se o sensor frontal não detecta obstáculo ou se o operador ativou o controle manual, mas a carga precisa ser de pelo menos 30%. Calcule e imprima o resultado com parênteses explícitos. Veja a solução em [Q11.go](Q11.go).
    **Saída esperada / observação:** Sensor frontal: false; controle manual: true; carga: 35%; pode avançar: true.
-12. Uma central calcula a prioridade como `2 + 3 * 4`. Imprima a expressão e compare com 20; depois use parênteses em `(2 + 3) * 4` e compare novamente. Registre em comentário por que os resultados mudam.
+12. Uma central calcula a prioridade como `2 + 3 * 4`. Imprima a expressão e compare com 20; depois use parênteses em `(2 + 3) * 4` e compare novamente. Registre em comentário por que os resultados mudam. Veja a solução em [Q12.go](Q12.go).
    **Saída esperada / observação:** Prioridade sem parênteses: 14; comparação com 20: false; com parênteses: 20; comparação com 20: true.
-13. Um contador de amostras começa em 6. Use `--` uma vez para representar uma amostra descartada, some 2 novas amostras com `+=` e imprima se o total supera a meta de 7.
+13. Um contador de amostras começa em 6. Use `--` uma vez para representar uma amostra descartada, some 2 novas amostras com `+=` e imprima se o total supera a meta de 7. Veja a solução em [Q13.go](Q13.go).
    **Saída esperada / observação:** Total de amostras: 7; supera a meta de 7: false.
-14. Um sensor registra 18.5 °C em uma variável `float32`, conforme o tipo estudado. Compare a leitura com o limite 20.0 e combine com a condição de ventilação ligada usando `&&`; imprima o estado calculado.
+14. Um sensor registra 18.5 °C em uma variável `float32`, conforme o tipo estudado. Compare a leitura com o limite 20.0 e combine com a condição de ventilação ligada usando `&&`; imprima o estado calculado. Veja a solução em [Q14.go](Q14.go).
    **Saída esperada / observação:** Temperatura: 18.5 °C; estado calculado: true.
-15. Na missão final, uma cápsula tem 23 kits para organizar em caixas de 5. Use uma constante para a capacidade, calcule caixas completas e sobras com `/` e `%`, atualize com `+=` a quantidade de kits extras recebidos (2), e avalie se há sobra e se o estoque final é suficiente para uma equipe de 24 pessoas. Combine a disponibilidade com `(antenaPrincipal || antenaReserva)` e `!alarmeAtivo`; imprima todas as contas e condições com `fmt.Println` e explique as variáveis com comentários. Não use `if` nem laços.
+15. Na missão final, uma cápsula tem 23 kits para organizar em caixas de 5. Use uma constante para a capacidade, calcule caixas completas e sobras com `/` e `%`, atualize com `+=` a quantidade de kits extras recebidos (2), e avalie se há sobra e se o estoque final é suficiente para uma equipe de 24 pessoas. Combine a disponibilidade com `(antenaPrincipal || antenaReserva)` e `!alarmeAtivo`; imprima todas as contas e condições com `fmt.Println` e explique as variáveis com comentários. Não use `if` nem laços. Veja a solução em [Q15.go](Q15.go).
    **Saída esperada / observação:** Capacidade: 5; kits iniciais: 23; caixas iniciais: 4; sobra inicial: 3; kits após extras: 25; caixas finais: 5; sobra final: 0; estoque suficiente: true; disponibilidade: true.
