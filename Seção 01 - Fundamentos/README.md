@@ -11,6 +11,20 @@ Esta pasta reúne os tópicos da primeira seção da jornada de Go no Coddy. Cad
 | [003 — Operadores básicos](003%20-%20Operadores%20B%C3%A1sicos/README.md) | Operações aritméticas, divisão, módulo, atribuições, incremento e decremento. |
 | [004 — Operadores de comparação e lógicos](004%20-%20Operadores%20de%20Compara%C3%A7%C3%A3o%20e%20L%C3%B3gicos/README.md) | Comparações, `&&`, `||`, `!` e precedência de operadores. |
 
+### Conteúdo do tópico 004
+
+O tópico 004 trabalha comparações e combinações de condições, sempre produzindo ou usando valores `bool` (`true` e `false`):
+
+1. **Igualdade e diferença:** `==` verifica se valores são iguais; `!=` verifica se são diferentes.
+2. **Comparação de ordem:** `<`, `>`, `<=` e `>=` comparam valores numéricos. As formas com `=` incluem o limite.
+3. **AND (`&&`):** o resultado só é `true` quando as duas condições são verdadeiras.
+4. **OR (`||`):** o resultado é `true` quando pelo menos uma condição é verdadeira.
+5. **NOT (`!`):** inverte um valor booleano sem alterar a variável original.
+6. **Precedência:** `*`, `/` e `%` vêm antes de `+` e `-`; comparações vêm depois; `&&` tem precedência sobre `||`. `!` atua sobre o booleano, e parênteses deixam o agrupamento explícito.
+7. **Recapitulação:** combina comparações e operadores lógicos com contas, variáveis e expressões agrupadas.
+
+O material completo do tópico tem exemplos, **7 fixações autorais** e **15 desafios autorais cumulativos**. Os desafios retomam impressão, comentários, tipos, variáveis, constantes e operadores dos tópicos 001–003. Veja as instruções e enunciados no [README completo do tópico 004](004%20-%20Operadores%20de%20Compara%C3%A7%C3%A3o%20e%20L%C3%B3gicos/README.md).
+
 ## Executar um exercício
 
 Cada arquivo `.go` é um programa independente, com seu próprio `package main` e `func main`. Execute um arquivo por vez, a partir da raiz do repositório.
