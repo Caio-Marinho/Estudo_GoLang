@@ -1,6 +1,6 @@
 # Go — Seção 01: Fundamentos
 
-Esta pasta reúne os tópicos da primeira seção da jornada de Go no Coddy. Cada tópico mantém seu próprio README, exemplos e exercícios, seguindo o modelo do tópico 003.
+Tópicos da primeira seção da jornada de Go no Coddy.
 
 ## Tópicos
 
