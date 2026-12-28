@@ -179,4 +179,10 @@ Os exercícios abaixo são autorais e diferentes dos enunciados da plataforma. A
 
 ## Referências
 
-- [Jornada Go — Coddy](https://coddy.tech/landing/go)
+- [Comparison Operators - Part 1 — Coddy](https://coddy.tech/learn/go/fundamentals/comparison_operators__part_1)
+- [Comparison Operators - Part 2 — Coddy](https://coddy.tech/learn/go/fundamentals/comparison_operators__part_2)
+- [Logical AND Operator — Coddy](https://coddy.tech/learn/go/fundamentals/logical_and_operator)
+- [Logical OR Operator — Coddy](https://coddy.tech/learn/go/fundamentals/logical_or_operator)
+- [Logical NOT Operator — Coddy](https://coddy.tech/learn/go/fundamentals/logical_not_operator)
+- [Operator Precedence Basics — Coddy](https://coddy.tech/learn/go/fundamentals/operator_precedence_basics)
+- [Recap - Making Comparisons — Coddy](https://coddy.tech/learn/go/fundamentals/recap__making_comparisons)

@@ -270,4 +270,7 @@ func main() {
 
 ## Referências
 
-- [Jornada Go — Coddy](https://coddy.tech/landing/go)
+- [What is Go? — Coddy](https://coddy.tech/learn/go/fundamentals/what_is_go)
+- [Hello World — Coddy](https://coddy.tech/learn/go/fundamentals/hello_world)
+- [Println — Coddy](https://coddy.tech/learn/go/fundamentals/println)
+- [Go Comments — Coddy](https://coddy.tech/learn/go/fundamentals/go_comments)

@@ -611,4 +611,13 @@ func main() {
 
 ## Referências
 
-- [Jornada Go — Coddy](https://coddy.tech/landing/go)
+- [What is a variable — Coddy](https://coddy.tech/learn/go/fundamentals/what_is_a_variable)
+- [Type Inference with `:=` — Coddy](https://coddy.tech/learn/go/fundamentals/type_inference_with_)
+- [Integers (int) — Coddy](https://coddy.tech/learn/go/fundamentals/integers_int)
+- [Floating-Point Numbers — Coddy](https://coddy.tech/learn/go/fundamentals/floatingpoint_numbers)
+- [Booleans — Coddy](https://coddy.tech/learn/go/fundamentals/booleans)
+- [Strings — Coddy](https://coddy.tech/learn/go/fundamentals/strings)
+- [Zero Values — Coddy](https://coddy.tech/learn/go/fundamentals/zero_values)
+- [Constants — Coddy](https://coddy.tech/learn/go/fundamentals/constants)
+- [Naming Conventions — Coddy](https://coddy.tech/learn/go/fundamentals/naming_conventions)
+- [Recap - Variables and Types — Coddy](https://coddy.tech/learn/go/fundamentals/recap__variables_and_types)

@@ -265,4 +265,10 @@ Sem exemplo montado, só as instruções. Monte tudo do zero, pensando na ordem 
 
 ## Referências
 
-- [Jornada Go — Coddy](https://coddy.tech/landing/go)
+- [Arithmetic Operators — Coddy](https://coddy.tech/learn/go/fundamentals/arithmetic_operators)
+- [Division Operator — Coddy](https://coddy.tech/learn/go/fundamentals/division_operator)
+- [The Modulo Operator — Coddy](https://coddy.tech/learn/go/fundamentals/the_modulo_operator)
+- [Assignment Operator — Coddy](https://coddy.tech/learn/go/fundamentals/assignment_operator)
+- [Augmented Assignment Operators — Coddy](https://coddy.tech/learn/go/fundamentals/augmented_assignment_operators)
+- [Increment and Decrement — Coddy](https://coddy.tech/learn/go/fundamentals/increment_and_decrement)
+- [Recap - Calculations — Coddy](https://coddy.tech/learn/go/fundamentals/recap__calculations)
