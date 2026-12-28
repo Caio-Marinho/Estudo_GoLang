@@ -176,3 +176,7 @@ Os exercícios abaixo são autorais e diferentes dos enunciados da plataforma. A
    **Saída esperada / observação:** Temperatura: 18.5 °C; estado calculado: true.
 15. Na missão final, uma cápsula tem 23 kits para organizar em caixas de 5. Use uma constante para a capacidade, calcule caixas completas e sobras com `/` e `%`, atualize com `+=` a quantidade de kits extras recebidos (2), e avalie se há sobra e se o estoque final é suficiente para uma equipe de 24 pessoas. Combine a disponibilidade com `(antenaPrincipal || antenaReserva)` e `!alarmeAtivo`; imprima todas as contas e condições com `fmt.Println` e explique as variáveis com comentários. Não use `if` nem laços. Veja a solução em [Q15.go](Q15.go).
    **Saída esperada / observação:** Capacidade: 5; kits iniciais: 23; caixas iniciais: 4; sobra inicial: 3; kits após extras: 25; caixas finais: 5; sobra final: 0; estoque suficiente: true; disponibilidade: true.
+
+## Referências
+
+- [Jornada Go — Coddy](https://coddy.tech/landing/go)

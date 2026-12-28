@@ -262,3 +262,7 @@ Sem exemplo montado, só as instruções. Monte tudo do zero, pensando na ordem 
    **Saída esperada / observação:** Juros: 200; total: 1200.
 15. Calcule o troco de uma compra de 37 paga com 50. Depois, divida o troco igualmente entre 2 pessoas usando `float` e imprima o troco e a parte de cada pessoa. Veja a solução em [Q15.go](Q15.go).
    **Saída esperada / observação:** Troco: 13; parte de cada pessoa: 6.5.
+
+## Referências
+
+- [Jornada Go — Coddy](https://coddy.tech/landing/go)

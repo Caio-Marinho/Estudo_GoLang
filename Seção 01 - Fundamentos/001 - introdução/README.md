@@ -267,3 +267,7 @@ func main() {
 ### QUESTÃO DESAFIO DO TÓPICO
 
 **Instruções:** sem olhar os exemplos acima, monte o programa do zero que apresente você para a turma: comente no topo o que o programa faz, imprima uma saudação com seu nome, depois sua cidade e por fim uma frase dizendo o que você quer aprender em Go. Pense na ordem das linhas, no que é texto e no que precisa de aspas, e confira maiúsculas e minúsculas antes de rodar. Saída esperada em 3 linhas, uma informação por linha.
+
+## Referências
+
+- [Jornada Go — Coddy](https://coddy.tech/landing/go)
