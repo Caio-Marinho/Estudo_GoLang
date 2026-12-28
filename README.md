@@ -8,7 +8,7 @@ Repositório pessoal de estudos de **Go (Golang)**. Reúne material organizado p
 
 O índice e os tópicos desta seção estão na pasta [Seção 01 - Fundamentos](Se%C3%A7%C3%A3o%2001%20-%20Fundamentos/README.md).
 
-Cada tópico tem um README com explicações e instruções. Os arquivos `.go` guardam os exemplos e exercícios correspondentes.
+Cada tópico tem um README com explicações e instruções. Cada questão fica em sua própria pasta, com o código em `main.go`.
 
 ## Créditos do material
 
@@ -91,11 +91,13 @@ func main() {
 }
 ```
 
-Execute o programa:
+Execute o programa pelo arquivo:
 
 ```bash
-go run .
+go run main.go
 ```
+
+Em um projeto configurado com módulos (`go.mod`), também dá para usar `go run .` dentro da pasta do programa.
 
 Para gerar um executável:
 
@@ -105,21 +107,22 @@ go build
 
 ## Executar um exercício
 
-Cada arquivo `.go` dentro dos tópicos da Seção 01 é um programa independente e tem seu próprio `package main` e `func main`. Execute um arquivo por vez, a partir da raiz do repositório.
+Cada questão fica em uma pasta própria com um `main.go`. Execute uma questão por vez, dentro da pasta dela ou apontando diretamente para o arquivo.
 
-No Linux ou macOS:
+A partir da raiz do repositório, passe o caminho do arquivo:
 
 ```bash
-go run "./Seção 01 - Fundamentos/001 - introdução/intro1.go"
+go run "Seção 01 - Fundamentos/001 - introdução/intro1/main.go"
 ```
 
-No Windows PowerShell:
+Também pode entrar na pasta da questão e executar o arquivo:
 
-```powershell
-go run ".\Seção 01 - Fundamentos\001 - introdução\intro1.go"
+```bash
+cd "Seção 01 - Fundamentos/001 - introdução/intro1"
+go run main.go
 ```
 
-Troque o caminho pelo arquivo que deseja estudar. As aspas são necessárias porque alguns nomes de pastas têm espaços. Não use `go run .` dentro de uma pasta de tópico: o Go tentaria compilar todos os arquivos daquela pasta juntos, e as várias funções `main` entrariam em conflito.
+`go run .` indica ao Go para executar o pacote da pasta atual. Use esse formato dentro da pasta da questão, onde está o `main.go`; não na pasta do tópico, que contém várias pastas de questões. No modo padrão com módulos, esse formato precisa de um `go.mod`. Este repositório ainda não tem `go.mod`, então use aqui `go run main.go` ou passe o caminho completo do arquivo como no primeiro exemplo.
 
 ## Referências
 
