@@ -609,6 +609,10 @@ func main() {
 
 **Instruções:** sem olhar os exemplos acima, monte o programa do zero que cadastre um aluno de um curso e mostre a ficha: nome do curso como constante, nome do aluno, idade, altura, se está aprendendo e uma observação que começa vazia e depois ganha texto. Declare uma variável sem inicializar para mostrar o valor zero antes de preencher, use camelCase em tudo e imprima cada informação em sua linha, na ordem da ficha. Pense no que é constante e no que muda, no que declarar com var e com :=, e em que momento imprimir o valor zero para ele aparecer. Saída esperada em 7 linhas, contando a linha do valor zero.
 
+## Observação sobre execução dos arquivos
+
+Cada exercício é um programa independente, então execute um por vez. A partir da pasta do tópico, use `go run ./nome-da-questao/main.go`; também pode entrar na pasta da questão e executar `go run main.go`. Também é possível executar o arquivo pelo botão Run do editor.
+
 ## Referências
 
 - [What is a variable — Coddy](https://coddy.tech/learn/go/fundamentals/what_is_a_variable)
