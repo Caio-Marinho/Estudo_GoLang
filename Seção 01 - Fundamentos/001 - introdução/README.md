@@ -268,6 +268,10 @@ func main() {
 
 **Instruções:** sem olhar os exemplos acima, monte o programa do zero que apresente você para a turma: comente no topo o que o programa faz, imprima uma saudação com seu nome, depois sua cidade e por fim uma frase dizendo o que você quer aprender em Go. Pense na ordem das linhas, no que é texto e no que precisa de aspas, e confira maiúsculas e minúsculas antes de rodar. Saída esperada em 3 linhas, uma informação por linha.
 
+## Observação sobre execução dos arquivos
+
+Cada exercício é um programa independente, então execute um por vez. A partir da pasta do tópico, use `go run ./nome-da-questao/main.go`; também pode entrar na pasta da questão e executar `go run main.go`. Também é possível executar o arquivo pelo botão Run do editor.
+
 ## Referências
 
 - [What is Go? — Coddy](https://coddy.tech/learn/go/fundamentals/what_is_go)
