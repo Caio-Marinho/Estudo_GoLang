@@ -107,7 +107,9 @@ go build
 
 ## Executar um exercício
 
-Cada questão fica em uma pasta própria com um `main.go`. Execute uma questão por vez, dentro da pasta dela ou apontando diretamente para o arquivo.
+Cada questão fica em uma pasta própria com um `main.go`. Execute uma questão por vez, apontando para o arquivo ou entrando na pasta da questão.
+
+### Linux e macOS
 
 A partir da raiz do repositório, passe o caminho do arquivo:
 
@@ -115,14 +117,29 @@ A partir da raiz do repositório, passe o caminho do arquivo:
 go run "Seção 01 - Fundamentos/001 - introdução/intro1/main.go"
 ```
 
-Também pode entrar na pasta da questão e executar o arquivo:
+Ou entre na pasta da questão e execute `main.go`:
 
 ```bash
 cd "Seção 01 - Fundamentos/001 - introdução/intro1"
 go run main.go
 ```
 
-`go run .` indica ao Go para executar o pacote da pasta atual. Use esse formato dentro da pasta da questão, onde está o `main.go`; não na pasta do tópico, que contém várias pastas de questões. No modo padrão com módulos, esse formato precisa de um `go.mod`. Este repositório ainda não tem `go.mod`, então use aqui `go run main.go` ou passe o caminho completo do arquivo como no primeiro exemplo.
+### Windows — PowerShell
+
+A partir da raiz do repositório, passe o caminho do arquivo:
+
+```powershell
+go run ".\Seção 01 - Fundamentos\001 - introdução\intro1\main.go"
+```
+
+Ou entre na pasta da questão e execute `main.go`:
+
+```powershell
+Set-Location ".\Seção 01 - Fundamentos\001 - introdução\intro1"
+go run main.go
+```
+
+`go run .` indica ao Go para executar o pacote da pasta atual. Use esse formato dentro da pasta da questão, onde está o `main.go`, e não na pasta do tópico. No modo padrão com módulos, é necessário haver um `go.mod`; este repositório ainda não tem esse arquivo. Por isso, os exemplos acima usam `go run main.go` ou o caminho completo do arquivo.
 
 ## Referências
 

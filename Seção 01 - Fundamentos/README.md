@@ -4,22 +4,39 @@ Esta pasta reúne os tópicos da primeira seção da jornada de Go no Coddy. Cad
 
 ## Executar uma questão
 
-Cada questão fica em uma pasta com seu próprio `main.go`. Rode uma questão por vez.
+Cada questão fica em uma pasta própria com um `main.go`. Execute uma questão por vez.
 
-A partir da pasta do repositório, passe o caminho até o arquivo, por exemplo:
+### Linux e macOS
+
+A partir da raiz do repositório:
 
 ```bash
 go run "Seção 01 - Fundamentos/005 - Entrada-Saída Básica/Q1/main.go"
 ```
 
-Ou entre na pasta da questão e rode o arquivo pelo nome:
+Ou entre na pasta da questão:
 
 ```bash
 cd "Seção 01 - Fundamentos/005 - Entrada-Saída Básica/Q1"
 go run main.go
 ```
 
-`go run .` executa o pacote da pasta atual; use-o dentro da pasta da questão, onde está o `main.go`, e nunca na pasta do tópico. No modo padrão com módulos, esse formato precisa de um `go.mod`. Como este repositório ainda não tem `go.mod`, use os comandos com `main.go` acima.
+### Windows — PowerShell
+
+A partir da raiz do repositório:
+
+```powershell
+go run ".\Seção 01 - Fundamentos\005 - Entrada-Saída Básica\Q1\main.go"
+```
+
+Ou entre na pasta da questão:
+
+```powershell
+Set-Location ".\Seção 01 - Fundamentos\005 - Entrada-Saída Básica\Q1"
+go run main.go
+```
+
+`go run .` executa o pacote da pasta atual. Use-o dentro da pasta da questão, onde está o `main.go`, nunca na pasta do tópico. No modo padrão com módulos, esse formato precisa de um `go.mod`; este repositório ainda não tem esse arquivo, então use os exemplos com `main.go` acima.
 
 ## Tópicos
 
