@@ -47,3 +47,4 @@ go run main.go
 | [003 — Operadores básicos](003%20-%20Operadores%20B%C3%A1sicos/README.md) | Operações aritméticas, divisão, módulo, atribuições, incremento e decremento. |
 | [004 — Operadores de comparação e lógicos](004%20-%20Operadores%20de%20Compara%C3%A7%C3%A3o%20e%20L%C3%B3gicos/README.md) | Igualdade e diferença (`==`, `!=`); ordem (`<`, `>`, `<=`, `>=`); AND (`&&`), OR (<code>&#124;&#124;</code>), NOT (`!`); precedência, parênteses e recapitulação com expressões combinadas. |
 | [005 — Entrada/Saída Básica](005%20-%20Entrada-Sa%C3%ADda%20B%C3%A1sica/README.md) | `fmt.Printf`, verbos de formato (`%v`, `%s`, `%d`, `%f`, `%t`, `%%`), impressão de tipos com `%T`, entrada com `fmt.Scan`/`fmt.Scanln` e recapitulação. |
+| [006 — Controle de fluxo: condicionais](006%20-%20Controle%20de%20Fluxo%20-%20Condicionais/README.md) | `if`, `else`, `else if`, escopo e inicialização em condicionais, `switch`, `fallthrough` e recapitulação. |
