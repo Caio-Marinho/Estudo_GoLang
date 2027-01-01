@@ -140,49 +140,49 @@ fmt.Println("Total:", total)
 Os enunciados abaixo são autorais e diferentes dos exercícios da plataforma. Eles retomam impressão, comentários, variáveis, tipos, operadores, comparações, condicionais e entrada/saída dos tópicos anteriores quando isso se encaixa no problema. Resolva cada questão na pasta correspondente, completando o `main.go`.
 
 1. Uma boia faz três checagens. Use um loop para imprimir “Checagem 1”, “Checagem 2” e “Checagem 3” em linhas separadas; depois imprima “Boia pronta”. Veja o arquivo de início em [Q1/main.go](Q1/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Checagem 1; Checagem 2; Checagem 3; Boia pronta.
 
 2. Um elevador de carga registra somente as paradas pares entre 2 e 10. Use um for básico com incremento de 2 e imprima cada parada. Veja o arquivo de início em [Q2/main.go](Q2/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Parada 2; Parada 4; Parada 6; Parada 8; Parada 10.
 
 3. Uma reserva começa com 11 unidades. Use for somente com condição para imprimir o valor e retirar 4 unidades por iteração usando -= até a condição ficar falsa. Veja o arquivo de início em [Q3/main.go](Q3/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Reserva 11; Reserva 7; Reserva 3; Reserva esgotada.
 
 4. Uma turbina testa estágios de 1 a 8. Calcule a pressão como `10 + estágio*3`; ao atingir 22, imprima o estágio e encerre com break. Depois do loop, imprima “Teste encerrado”. Veja o arquivo de início em [Q4/main.go](Q4/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Estágio: 4; Teste encerrado.
 
 5. Registre os turnos de 1 a 8, mas pule os turnos 3 e 7 com continue. Imprima os números dos outros turnos. Veja o arquivo de início em [Q5/main.go](Q5/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Turno 1, Turno 2, Turno 4, Turno 5, Turno 6 e Turno 8.
 
 6. Uma estação possui 2 setores e 4 canais em cada setor. Use loops aninhados para imprimir “Setor X, canal Y”, deixando os canais de cada setor na mesma linha. Veja o arquivo de início em [Q6/main.go](Q6/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Cada setor ocupa uma linha, com canais 1 a 4 separados por tabulação.
 
 7. Leia quatro quantidades de pacotes. Use um loop para somar os valores com += e, ao final, imprima o total usando fmt.Printf. Veja o arquivo de início em [Q7/main.go](Q7/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Entrada de exemplo: 5, 3, 8, 4; saída: Total de pacotes: 20.
 
 8. Uma calibração começa em 5 e aumenta 3 pontos por rodada. Use for somente com condição para imprimir os valores enquanto forem menores que 15; atualize o contador dentro do bloco. Veja o arquivo de início em [Q8/main.go](Q8/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Calibração: 5; Calibração: 8; Calibração: 11; Calibração: 14.
 
 9. Um scanner verifica compartimentos de 1 a 12. Use continue para ignorar os compartimentos múltiplos de 4; para os outros, imprima “Verificando compartimento X”. Veja o arquivo de início em [Q9/main.go](Q9/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Mostra os compartimentos 1, 2, 3, 5, 6, 7, 9, 10 e 11.
 
 10. Uma grade de inspeção tem 3 fileiras e 2 posições em cada uma. Use dois loops aninhados para imprimir identificadores no formato “F1-P1”, deixando cada fileira em sua própria linha. Veja o arquivo de início em [Q10/main.go](Q10/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Cada linha contém F<fileira>-P1 e F<fileira>-P2, para fileiras 1 a 3.
 
 11. Percorra os valores de 1 a 10. Com if/else, conte quantos são pares e quantos são ímpares usando o resto da divisão por 2. Imprima as duas contagens depois do loop. Veja o arquivo de início em [Q11/main.go](Q11/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Pares: 5; Ímpares: 5.
 
 12. A bateria começa com 4 unidades e recebe 3 por ciclo. Use um loop com condição para atualizar a carga; quando chegar a pelo menos 13, imprima a carga e use break. Imprima “Carga suficiente” depois do loop. Veja o arquivo de início em [Q12/main.go](Q12/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** 13; Carga suficiente.
 
 13. Uma torre mede dois níveis, cada um com três sensores. Use loops aninhados e fmt.Printf para imprimir o nível, o sensor e o valor calculado `nível + sensor`. Veja o arquivo de início em [Q13/main.go](Q13/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Para os níveis 1 e 2, percorre os sensores 1, 2 e 3 e imprime o valor correspondente.
 
 14. Leia três leituras inteiras de um sensor usando um loop. Conte quantas são maiores ou iguais a 20 e imprima essa contagem depois da última leitura. Veja o arquivo de início em [Q14/main.go](Q14/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Entrada de exemplo: 20, 19, 25; saída: Número de leituras maiores ou iguais a 20: 2.
 
 15. Leia um número inteiro que informa quantos registros serão processados. Depois, leia cada valor inteiro dentro de um loop. Ignore valores zero com continue, some os demais e use break assim que a soma alcançar pelo menos 30. No fim, imprima a soma e indique com if/else se a meta foi atingida. Não use outro tipo de loop. Veja o arquivo de início em [Q15/main.go](Q15/main.go).
-   **Saída esperada / observação:** [Preencher ao resolver]
+   **Saída esperada / observação:** Entrada de exemplo: quantidade 4 e valores 0, 15, 15, 1; saída: Soma final: 30; Meta atingida!
 
 ## Observação sobre execução dos arquivos
 
