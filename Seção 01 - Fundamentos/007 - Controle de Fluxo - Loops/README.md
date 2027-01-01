@@ -181,7 +181,7 @@ Os enunciados abaixo são autorais e diferentes dos exercícios da plataforma. E
 14. Leia três leituras inteiras de um sensor usando um loop. Conte quantas são maiores ou iguais a 20 e imprima essa contagem depois da última leitura. Veja o arquivo de início em [Q14/main.go](Q14/main.go).
    **Saída esperada / observação:** [Preencher ao resolver]
 
-15. L Veja o arquivo de início em [Q15/main.go](Q15/main.go).
+15. Leia um número inteiro que informa quantos registros serão processados. Depois, leia cada valor inteiro dentro de um loop. Ignore valores zero com continue, some os demais e use break assim que a soma alcançar pelo menos 30. No fim, imprima a soma e indique com if/else se a meta foi atingida. Não use outro tipo de loop. Veja o arquivo de início em [Q15/main.go](Q15/main.go).
    **Saída esperada / observação:** [Preencher ao resolver]
 
 ## Observação sobre execução dos arquivos
